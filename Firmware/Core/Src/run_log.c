@@ -14,7 +14,7 @@ static bool recording;  // 制御だけが更新。前の世代を今回のEnd�
 static RunPoseLog pose_log __attribute__((section(".axisram"), aligned(4)));
 _Static_assert(RUN_POSE_LOG_BYTES == RUN_LOG_TRAILER_BYTES,
                "走行ログの後ろの場所は推定の位置の区画の最大と同じ");
-// レビュー L2：区画の中身（最大 21.8 KB）は制御の周期（Finish）で書かず、
+// 区画の中身（最大 21.8 KB）は制御の周期（Finish）で書かず、
 // 背景が封印（CRC）の前に書く。End は大きさを決めて Commit と Finish だけ。
 // 封印中は次の Begin が失敗する（TuneLogStartRunRoute）ので、書き終わる
 // まで pose_log と区画の場所を誰も変えない。場所は大きさの後に置く。

@@ -1,13 +1,13 @@
 # Robotrace-Huiya
 
-Huiya（晦鴉）— ロボトレース競技用ロボット。
+Huiya — a robot for the Robotrace competition.
 
-| 内容 | 場所 |
+| Content | Location |
 |---|---|
-| CAD | Onshape: (link TBD) |
-| 回路図 | [Hardware/Schematic.pdf](Hardware/Schematic.pdf) |
-| パーツ配置図 | [Hardware/MainPCB-Assembly.pdf](Hardware/MainPCB-Assembly.pdf), [Hardware/SensorPCB-Assembly.pdf](Hardware/SensorPCB-Assembly.pdf) |
-| 本体ファームウェア | [Firmware/](Firmware/) |
-| M5StickC Plus2 の UART–Wi-Fi ブリッジ／ロガー | [M5/](M5/) |
+| CAD | [Onshape](https://cad.onshape.com/documents/1698223108c8092fdea9f668/w/e2a40b9af1df3e88bce895c4/e/37bc640082785d153ecdc20c) |
+| Schematic | [Hardware/Schematic.pdf](Hardware/Schematic.pdf) |
+| Assembly drawings | [Hardware/MainPCB-Assembly.pdf](Hardware/MainPCB-Assembly.pdf), [Hardware/SensorPCB-Assembly.pdf](Hardware/SensorPCB-Assembly.pdf) |
+| Main firmware | [Firmware/](Firmware/) |
+| M5StickC Plus2 UART–Wi-Fi bridge / logger | [M5/](M5/) |
 
-ドキュメントは追って追加します。
+Documentation will be added later.
