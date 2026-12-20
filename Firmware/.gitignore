@@ -1,0 +1,12 @@
+/build/
+# Course recordings in simulated Flash survive clean builds and stay local.
+/Simulator/data/
+/.mxproject
+/.settings/
+/.project
+/.cproject
+*.bak
+__pycache__/
+MXTmpFiles/
+*.ioc.bak
+*.pyc

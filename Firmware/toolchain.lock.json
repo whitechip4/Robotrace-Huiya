@@ -1,0 +1,61 @@
+{
+  "revision": "1",
+  "date": "2026-10-03",
+  "mcu": "STM32H7A3VIT6",
+  "cubemx": {
+    "version": "6.18.1",
+    "database": "6.0.181",
+    "windows_archive": "https://sw-center.st.com/packs/resource/library/stm32cube_mx_v6181-win.zip",
+    "windows_sha256": "d7f02f3da28998f2aecdc427eaf457548107cf611b73a002876df972bd25d47c"
+  },
+  "stm32cube_h7": {
+    "version": "1.13.0",
+    "archive": "https://sw-center.st.com/packs/resource/firmware/stm32cube_fw_h7_v1130.zip",
+    "sha256": "740817c8c9ebe8c9cc438e04a4b3bdaa1259a929003a50695cf6f6f30c8a5d26",
+    "freertos": "10.6.2 (ST modified 20241011)",
+    "source": "Official ST archive; copied Drivers and Middlewares are part of this project"
+  },
+  "docker": {
+    "platform": "linux/amd64",
+    "base": "debian:12.9-slim@sha256:12c396bd585df7ec21d5679bb6a83d4878bc4415ce926c9e5ea6426d23c60bdc",
+    "apt_snapshot": "20250224T000000Z",
+    "gcc_arm_none_eabi": "15:12.2.rel1-1",
+    "binutils_arm_none_eabi": "2.40-2+18+b1",
+    "newlib": "3.3.0-1.3+deb12u1",
+    "make": "4.3-4.1",
+    "openocd": "0.12.0-1"
+  },
+  "host_requirements": {
+    "python": ">=3.10 (launcher and dependency-boundary tests; firmware/C unit tests use frozen Docker compilers)",
+    "docker": "Linux containers / BuildKit; host engine is not part of the compiler toolchain",
+    "tested_docker_engine": "29.2.0",
+    "cubemx_bundled_java": "21.0.10"
+  },
+  "unit_test": {
+    "revision": "1",
+    "unity_version": "2.6.1",
+    "unity_manifest": "Tests/vendor/Unity/manifest.json",
+    "host_gcc_package": "gcc-12=12.2.0-14",
+    "libc6_dev": "2.36-9+deb12u9",
+    "libasan8": "12.2.0-14",
+    "libubsan1": "12.2.0-14",
+    "sanitizers": [
+      "address",
+      "undefined"
+    ],
+    "repository_snapshot": "same frozen Docker apt snapshot; ARM/Cube/RTOS versions unchanged"
+  },
+  "format": {
+    "tool": "clang-format",
+    "version": "19.1.7",
+    "style": "toolchain/clang-format.yaml",
+    "scope": "Handwritten C11 only; Google C++ rules adapted in Core/README.md"
+  },
+  "lint": {
+    "tool": "ruff",
+    "version": "0.15.22",
+    "config": "toolchain/ruff.toml",
+    "scope": "Python tools; ruff check on whole files, ruff format on changed lines",
+    "install": "ruff of this version on PATH (pip install ruff==0.15.22), else uvx runs it"
+  }
+}

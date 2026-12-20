@@ -1,0 +1,10 @@
+.git
+.pio
+.venv
+private
+config/*.json
+include/secrets.h
+captures
+build
+__pycache__
+local/

@@ -1,0 +1,11 @@
+﻿.pio/
+.venv/
+include/secrets.h
+__pycache__/
+*.pyc
+config/*.json
+!config/*.example.json
+captures/
+/core_test*
+build/
+local/
